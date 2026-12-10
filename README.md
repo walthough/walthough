@@ -32,6 +32,7 @@ I’m a software engineering student at Tampere University of Applied Sciences (
 ![Arduino](https://img.shields.io/badge/Arduino-008184?style=flat-square&logo=arduino&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-006A8E?style=flat-square&logo=cisco&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-B93422?style=flat-square&logo=git&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-20232A?style=flat-square&logo=openai&logoColor=white)
 
 ## In progress
 
