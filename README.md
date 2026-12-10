@@ -1,6 +1,6 @@
 # hi, im wally
 
-student at Tampere University of Applied Sciences (TAMK). software and networking is cool
+2nd year student at Tampere University of Applied Sciences (TAMK). software and networking is cool
 
 ## Projects
 
