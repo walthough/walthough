@@ -4,7 +4,7 @@ I’m a software engineering student at Tampere University of Applied Sciences (
 
 ## Projects
 
-| Focus | Project | What I built |
+| Focus | Project | Description |
 | --- | --- | --- |
 | Frontend | [Task Time Tracker](https://github.com/walthough/Task-Time-Tracker) | A React interface for timing tasks, organizing work with tags, and reviewing time reports. |
 | Backend | [Movie Catalog API](https://github.com/walthough/movie-catalog-api) | A REST API built with Node.js, Express, and PostgreSQL, with JWT authentication and role-based permissions. |
@@ -35,7 +35,6 @@ I’m a software engineering student at Tampere University of Applied Sciences (
 
 ## In progress
 
-- A Discord bot.
-- A VALORANT stats tracker.
+- Genshin Buddy
 
 [Email me](mailto:wallyallan345@gmail.com)
