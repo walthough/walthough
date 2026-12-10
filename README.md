@@ -1,6 +1,6 @@
-# Hi, I’m Wally
+# hi, im wally
 
-I’m a software engineering student at Tampere University of Applied Sciences (TAMK). I build projects in web development and embedded systems, and I’m currently exploring AWS, databases, and data structures and algorithms.
+student at Tampere University of Applied Sciences (TAMK). software and networking is cool
 
 ## Projects
 
